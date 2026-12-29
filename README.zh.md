@@ -13,4 +13,4 @@
 | **[AI Made Easy](https://github.com/zhufu0801-sudo/prompt-library/blob/main/README.md)** | 不知道怎么跟 AI 说清楚时，填几个空就能得到一段提示词 | [打开网站](https://prompt-studio-demo.zhufu0801.chatgpt.site/) |
 | **[我太想进步了](https://github.com/zhufu0801-sudo/wo-tai-xiang-jinbu-le/blob/main/README.md)** | 练习听懂话外音、得体地回话 | [打开网站](https://zhufu0801-sudo.github.io/wo-tai-xiang-jinbu-le/) |
 
-下载的是 Windows 版：zip 先「全部解压缩」，再双击说明里写的那个文件。有问题，到各个页面上方的 Issues 里说。
+知筑、号機カルテ、故障診断ナビ 下载的是 Windows 版：zip 先「全部解压缩」，再双击说明里写的那个文件。其他的看各自的说明。有问题，到各个页面上方的 Issues 里说。

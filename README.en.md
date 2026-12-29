@@ -13,4 +13,4 @@ I turn slow and error-prone everyday work into small tools. Pick one and open it
 | **[AI Made Easy](https://github.com/zhufu0801-sudo/prompt-library/blob/main/README.en.md)** | Fill in a few blanks and get a prompt you can paste into any AI | [Open the site](https://prompt-studio-demo.zhufu0801.chatgpt.site/) |
 | **[Wo Tai Xiang Jinbu Le](https://github.com/zhufu0801-sudo/wo-tai-xiang-jinbu-le/blob/main/README.en.md)** | Practise reading hints and answering politely (Chinese and Japanese) | [Open the site](https://zhufu0801-sudo.github.io/wo-tai-xiang-jinbu-le/) |
 
-Downloads are for Windows: extract the zip first, then double-click the file named in the guide. For problems, use Issues at the top of each page.
+The Zhizhu, Gouki Karte and Shindan Navi downloads are for Windows: extract the zip first, then double-click the file named in the guide. For the others, see their own guides. For problems, use Issues at the top of each page.
