@@ -15,6 +15,6 @@
 | **[AI Made Easy](https://github.com/zhufu0801-sudo/prompt-library/blob/main/README.ja.md)** | いくつか記入するだけで、AI への頼み方の文章を作成 | [サ&#8288;イ&#8288;ト&#8288;を&#8288;開&#8288;く](https://prompt-studio-demo.zhufu0801.chatgpt.site/) |
 | **[我太想进步了](https://github.com/zhufu0801-sudo/wo-tai-xiang-jinbu-le/blob/main/README.ja.md)** | 遠回しな言い方をくみ取り、角を立てずに返す練習 | [サ&#8288;イ&#8288;ト&#8288;を&#8288;開&#8288;く](https://zhufu0801-sudo.github.io/wo-tai-xiang-jinbu-le/) |
 
-「体験版」は、登録もインストールもなしで、ブラウザーですぐに使えます。中の会社やデータは架空で、AI は1人1日5回までです。実在の会社名や個人情報は入力しないでください。紹介は[体験版のサイト](https://try.zhizhuai.top/products/ja/)にまとめています。
+「体験版」は、登録もインストールもなしで、ブラウザーですぐに使えます。中の会社とお客様は架空で、AI は1人1日5回までです。実在の会社名や個人情報は入力しないでください。紹介は[体験版のサイト](https://try.zhizhuai.top/products/ja/)にまとめています。
 
 知筑、号機カルテ、故障診断ナビのダウンロードは Windows 用です。zip を「すべて展開」してから、説明にあるファイルをダブルクリックしてください。ほかは、それぞれの説明をご覧ください。困ったときは、各ページ上部の Issues へどうぞ。
